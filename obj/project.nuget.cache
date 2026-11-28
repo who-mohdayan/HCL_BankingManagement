@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "DSSRGsCbDw4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Mohd Ayan\\Downloads\\Bankingmanagement_systemusing_Inheritance\\HCL_BankingManagement\\HCL_BankingManagement\\Bankingmanagement_systemusing_Inheritance.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Mohd Ayan\\.nuget\\packages\\microsoft.netcore.app.ref\\7.0.20\\microsoft.netcore.app.ref.7.0.20.nupkg.sha512",
+    "C:\\Users\\Mohd Ayan\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\7.0.20\\microsoft.windowsdesktop.app.ref.7.0.20.nupkg.sha512",
+    "C:\\Users\\Mohd Ayan\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\7.0.20\\microsoft.aspnetcore.app.ref.7.0.20.nupkg.sha512",
+    "C:\\Users\\Mohd Ayan\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\7.0.20\\microsoft.netcore.app.host.win-x64.7.0.20.nupkg.sha512"
+  ],
+  "logs": []
+}
